@@ -107,7 +107,7 @@
               - Laufende parlamentarische Diskussion von [Inklusions-Initiative](https://www.inklusions-initiative.ch) und Gegenvorschlag
 
               <aside class="notes">
-                
+
                 - Gerhard Andrey, 2023
                 - Inklusionsinitiative: Mehr Selbstbestimmung
               </aside>
@@ -223,7 +223,7 @@
               > <cite>[W3C WAI](https://www.w3.org/WAI/fundamentals/accessibility-intro/)</cite>
 
               <aside class="notes">
-                
+
                 - wahrnehmen, verstehen, navigieren und damit interagieren
                 - Hörbehinderungen, kognitive Behinderungen, neurologische Erkrankungen, körperliche Behinderungen,
                 Sprachbehinderungen und Sehbehinderungen.
@@ -313,6 +313,11 @@
                   <cite>By User <a href="https://en.wikipedia.org/wiki/User:Bmh_ca" class="extiw" title="en:User:Bmh ca">Bmh ca</a> on <a class="external text" href="https://en.wikipedia.org">en.wikipedia</a> - Photo by <a href="https://en.wikipedia.org/wiki/User:bmh_ca" class="extiw" title="en:User:bmh ca">Brian M Hunt</a>., <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=227477">Link</a></cite>
                 </figcaption>
               </figure>
+
+              <aside class="notes">
+
+                - Aufgabe: Kontrast auf eigener Webseite überprüfen
+              </aside>
             </script>
           </section>
           <section data-markdown>
@@ -345,7 +350,7 @@
               - Enspricht aktuell **WCAG 2.2 AA**
 
               <aside class="notes">
-                
+
                 - Zusätzliche Erfolgskriterien, z.B., dass fokussierte Elemente nicht komplett verdeckt sein dürfen
                 - Entfernung des Kriteriums "Parsing"
                 - WCAG 3.0 in Arbeit, neues Modell, aber auch Details wie neue Algorithmen für Kontrastberechnung
@@ -500,7 +505,7 @@
                 - Browser-Extension: [Vergleich mit axe](https://blog.scottlogic.com/2023/09/27/accessibility-tooling-wave-vs-axe.html)
               - [HTML_CodeSniffer](https://squizlabs.github.io/HTML_CodeSniffer/): _Check that your HTML code conforms to your coding standard_
 
-              Demo: [Node.js-Beispiel](https://github.com/cas-fe/Accessibility-Testing) mit axe und HTML_CodeSniffer
+              **Demo**: [Node.js-Beispiel](https://github.com/cas-fe/Accessibility-Testing) mit axe und HTML_CodeSniffer
             </script>
           </section>
           <section data-markdown>
@@ -514,9 +519,11 @@
               - Beispiel [inaccessible form](https://cas-fe.github.io/Accessibility/demos/form/form-inaccessible.html):
                 - axe, WAVE, HTML_CodeSniffer und Tenon finden alle Felder ohne Label.
 
+              <br>
+
               <div class="fragment">
 
-              - Case in point: [Building the most inaccessible site possible with a perfect Lighthouse score](https://www.matuzo.at/blog/building-the-most-inaccessible-site-possible-with-a-perfect-lighthouse-score/)
+              - Illustration: [Building the most inaccessible site possible with a perfect Lighthouse score](https://www.matuzo.at/blog/building-the-most-inaccessible-site-possible-with-a-perfect-lighthouse-score/)
 
               </div>
             </script>
@@ -691,7 +698,7 @@
               - «Attaching a role gives assistive technologies information about how to handle each element.»
               - Gewisse Elemente haben **implizite Rollen**:
                 - Beispiel: `<nav>` hat implizit die ARIA-Rolle `navigation`
-                - Sollte je nach Browser-Support trotzdem explizit hinzugefügt werden (für ältere Browser, welche `<nav>` nicht nativ unterstützen)
+                - Kann je nach Browser-Support trotzdem explizit hinzugefügt werden (für ältere Browser, welche `<nav>` nicht nativ unterstützen)
             </script>
           </section>
           <section data-markdown>
@@ -751,6 +758,11 @@
               #### In Diskussion
 
               - [focusgroup](https://developer.chrome.com/blog/focusgroup-rfc): Ersetzt "Roving Tabindex"-Implementationen in JavaScript.
+            </script>
+          </section>
+          <section data-markdown>
+            <script type="text/template">
+              ### i) Praxisbeispiele
             </script>
           </section>
         </section>
