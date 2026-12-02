@@ -39,36 +39,39 @@
 }
 
 /* Titles */
-@supports (-webkit-background-clip: text) {
-  .reveal h1,
-  .reveal h2,
-  .reveal h3 {
-    --custom-gradient-from: #004a9f;
-    --custom-gradient-to: #00bc42;
+@media screen {
+  @supports (-webkit-background-clip: text) {
+    .reveal h1,
+    .reveal h2,
+    .reveal h3 {
+      --custom-gradient-from: #004a9f;
+      --custom-gradient-to: #00bc42;
 
-    background: linear-gradient(to right, var(--custom-gradient-from), var(--custom-gradient-to));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    display: inline-block;
+      background: linear-gradient(
+        to right,
+        var(--custom-gradient-from),
+        var(--custom-gradient-to)
+      );
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
 
-    &:has(del) {
-      -webkit-text-fill-color: black;
+      &:has(del) {
+        -webkit-text-fill-color: black;
+      }
     }
-  }
-  .reveal h3 {
-    --custom-gradient-from: #9f2d00;
-    --custom-gradient-to: #d68f00;
-  }
-  .reveal h1::selection,
-  .reveal h2::selection,
-  .reveal h3::selection {
-    -webkit-background-clip: initial;
-    background-clip: initial;
-    -webkit-text-fill-color: initial;
-  }
-  .reveal h4 {
-    margin-top: 1em;
+    .reveal h3 {
+      --custom-gradient-from: #9f2d00;
+      --custom-gradient-to: #d68f00;
+    }
+    .reveal h1::selection,
+    .reveal h2::selection,
+    .reveal h3::selection {
+      -webkit-background-clip: initial;
+      background-clip: initial;
+      -webkit-text-fill-color: initial;
+    }
   }
 }
 
