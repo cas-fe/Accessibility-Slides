@@ -3,6 +3,7 @@
   --r-heading-font: "Merriweather", serif;
   --r-heading4-size: 1.15em;
   --r-main-font: "Merriweather", serif;
+  --r-link-color: #006be6;
 }
 
 .visually-hidden:not(:focus):not(:active) {
