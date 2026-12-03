@@ -24,6 +24,19 @@
 
 .reveal a {
   text-decoration: underline;
+
+  /* Replace text with href in printout  */
+  @media print {
+    &:not(:has(img)) {
+      span {
+        display: none;
+      }
+
+      &::after {
+        content: attr(href);
+      }
+    }
+  }
 }
 
 .reveal section[data-markdown] {

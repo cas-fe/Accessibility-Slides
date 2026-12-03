@@ -13,6 +13,16 @@ import RevealHighlight from "reveal.js/plugin/highlight";
 Reveal.initialize({
   hash: true,
   plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+  markdown: {
+    renderer: {
+      // Allow replacing text with href in print styles
+      link({ href, tokens }) {
+        const text = this.parser.parseInline(tokens);
+
+        return `<a href="${href}"><span>${text}</span></a>`;
+      },
+    },
+  },
 });
 
 Reveal.configure({ pdfSeparateFragments: false });
